@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 320" role="img">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#202958"/>
+      <stop offset="1" stop-color="#111832"/>
+    </linearGradient>
+    <linearGradient id="center" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#26275B"/>
+      <stop offset=".55" stop-color="#151B40"/>
+      <stop offset="1" stop-color="#10203C"/>
+    </linearGradient>
+    <linearGradient id="code" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C4B5FD"/>
+      <stop offset=".55" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop offset="0" stop-color="#6D28D9" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#6D28D9" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-35%" y="-35%" width="180%" height="190%">
+      <feDropShadow dx="0" dy="7" stdDeviation="7" flood-color="#050816" flood-opacity=".5"/>
+    </filter>
+    <filter id="glow" x="-70%" y="-70%" width="240%" height="240%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <ellipse cx="250" cy="158" rx="208" ry="139" fill="url(#halo)"/>
+  <ellipse cx="250" cy="159" rx="153" ry="120" fill="none" stroke="#8B5CF6" stroke-opacity=".22" stroke-width="1.5" stroke-dasharray="4 9"/>
+  <ellipse cx="250" cy="159" rx="191" ry="144" fill="none" stroke="#38BDF8" stroke-opacity=".12" stroke-width="1.2"/>
+  <circle cx="250" cy="33" r="3" fill="#A78BFA"/>
+  <circle cx="64" cy="158" r="3" fill="#38BDF8"/>
+  <circle cx="434" cy="121" r="3" fill="#C4B5FD"/>
+
+  <g filter="url(#shadow)" font-family="Inter, Segoe UI, sans-serif">
+    <g>
+      <rect x="20" y="31" width="116" height="72" rx="16" fill="url(#card)" stroke="#8B5CF6" stroke-opacity=".55"/>
+      <rect x="31" y="45" width="34" height="34" rx="11" fill="#8B5CF6" fill-opacity=".18"/>
+      <path d="m48 50 2.3 7 7.2 2.3-7.2 2.4-2.3 7-2.4-7-7.1-2.4 7.1-2.3Z" fill="none" stroke="#C4B5FD" stroke-linejoin="round" stroke-width="1.7"/>
+      <path d="m59 45 .9 2.6 2.6.9-2.6.9-.9 2.6-.9-2.6-2.6-.9 2.6-.9Z" fill="#E9D5FF"/>
+      <text x="74" y="61" fill="#F4F2FF" font-size="10.5" font-weight="700">Explain</text>
+      <text x="74" y="76" fill="#AEBBD2" font-size="9">Code clearly</text>
+    </g>
+
+    <g>
+      <rect x="364" y="30" width="116" height="72" rx="16" fill="url(#card)" stroke="#F472B6" stroke-opacity=".42"/>
+      <rect x="375" y="44" width="34" height="34" rx="11" fill="#F472B6" fill-opacity=".15"/>
+      <path d="M386 58a6 6 0 0 1 12 0v7h-12Zm-3-3h3m12 0h3m-14 12-3 4m15-4 3 4" fill="none" stroke="#F9A8D4" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"/>
+      <circle cx="390" cy="58" r="1" fill="#F9A8D4"/>
+      <circle cx="394" cy="58" r="1" fill="#F9A8D4"/>
+      <text x="418" y="61" fill="#F4F2FF" font-size="10.5" font-weight="700">Debug</text>
+      <text x="418" y="76" fill="#AEBBD2" font-size="9">Find issues</text>
+    </g>
+
+    <g>
+      <rect x="8" y="193" width="124" height="72" rx="16" fill="url(#card)" stroke="#38BDF8" stroke-opacity=".38"/>
+      <rect x="19" y="207" width="34" height="34" rx="11" fill="#38BDF8" fill-opacity=".14"/>
+      <path d="M31 213h9l5 5v15H28v-17a3 3 0 0 1 3-3Zm8 0v6h6m-13 3h7m-7 4h11m-11 4h11" fill="none" stroke="#7DD3FC" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/>
+      <text x="62" y="224" fill="#F4F2FF" font-size="10.5" font-weight="700">Document</text>
+      <text x="62" y="239" fill="#AEBBD2" font-size="9">Explain code</text>
+    </g>
+
+    <g>
+      <rect x="368" y="169" width="124" height="72" rx="16" fill="url(#card)" stroke="#38BDF8" stroke-opacity=".4"/>
+      <rect x="379" y="183" width="34" height="34" rx="11" fill="#38BDF8" fill-opacity=".14"/>
+      <path d="M398 188v9m0 0-7 6m7-6 7 6" fill="none" stroke="#7DD3FC" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"/>
+      <circle cx="398" cy="187" r="2.5" fill="#38BDF8"/>
+      <circle cx="391" cy="205" r="2.5" fill="#38BDF8"/>
+      <circle cx="405" cy="205" r="2.5" fill="#38BDF8"/>
+      <text x="422" y="200" fill="#F4F2FF" font-size="10.5" font-weight="700">Repository</text>
+      <text x="422" y="215" fill="#AEBBD2" font-size="9">Codebase chat</text>
+    </g>
+
+    <g>
+      <rect x="190" y="243" width="120" height="64" rx="15" fill="url(#card)" stroke="#A78BFA" stroke-opacity=".48"/>
+      <rect x="202" y="257" width="34" height="34" rx="11" fill="#A78BFA" fill-opacity=".16"/>
+      <path d="m220 263-6 11h7l-2 10 8-13h-7l2-8Z" fill="none" stroke="#C4B5FD" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"/>
+      <text x="246" y="273" fill="#F4F2FF" font-size="10.5" font-weight="700">Optimize</text>
+      <text x="246" y="288" fill="#AEBBD2" font-size="9">Improve code</text>
+    </g>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="178" y="90" width="144" height="136" rx="26" fill="url(#center)" stroke="#8B5CF6" stroke-opacity=".7" stroke-width="1.5"/>
+    <rect x="184" y="96" width="132" height="124" rx="22" fill="none" stroke="#38BDF8" stroke-opacity=".16"/>
+    <circle cx="250" cy="155" r="42" fill="#8B5CF6" fill-opacity=".1"/>
+    <path d="m234 139-17 16 17 16m32-32 17 16-17 16m-7-42-20 53"
+          fill="none" stroke="url(#code)" stroke-linecap="round" stroke-linejoin="round"
+          stroke-width="5.5" filter="url(#glow)"/>
+    <path d="m234 139-17 16 17 16m32-32 17 16-17 16m-7-42-20 53"
+          fill="none" stroke="url(#code)" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <text x="250" y="201" fill="#C7D2FE" font-family="Inter, Segoe UI, sans-serif"
+          font-size="8" font-weight="600" letter-spacing="2.2" text-anchor="middle">AI CODE TOOLS</text>
+    <circle cx="293" cy="111" r="4" fill="#38BDF8"/>
+    <circle cx="203" cy="202" r="3" fill="#A78BFA"/>
+  </g>
+</svg>
