@@ -9,4 +9,5 @@ htmlcov/
 chroma_db/
 *.log
 .streamlit/secrets.toml
+backend/*.db
 

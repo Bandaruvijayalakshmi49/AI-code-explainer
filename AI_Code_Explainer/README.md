@@ -42,6 +42,19 @@ Edit `backend\.env` and set at least:
 - `JWT_SECRET_KEY`: a long random value.
 - `CHROMA_PERSIST_DIRECTORY`: keep `./chroma_db`.
 
+Before starting the full application, verify the Gemini connection from the
+backend folder:
+
+```powershell
+cd backend
+..\.venv\Scripts\python.exe -m app.services.gemini_connection
+```
+
+The check makes a minimal Gemini request and reports only success or a
+sanitized error. Restart the backend after changing `backend\.env`; operating
+system environment variables named `GEMINI_API_KEY` take precedence over the
+file value.
+
 For MySQL:
 
 ```powershell

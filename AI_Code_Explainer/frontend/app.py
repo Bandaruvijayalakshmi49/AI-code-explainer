@@ -1293,7 +1293,14 @@ def render_landing_page():
 
 def auth_gate():
     if st.session_state.get("token"):
-        return True
+        user = st.session_state.get("user")
+        if isinstance(user, dict) and isinstance(user.get("name"), str):
+            return True
+
+        st.session_state.pop("token", None)
+        st.session_state.pop("user", None)
+        st.session_state.public_view = "auth"
+        st.session_state.auth_tab = "Sign in"
 
     if st.session_state.get("public_view", "landing") == "landing":
         render_landing_page()
@@ -1518,7 +1525,7 @@ def code_workspace(operation):
                 "depth": depth,
             }
             with st.spinner("Analyzing source code..."):
-                result = api_post(endpoint, payload, timeout=300)
+                result = api_post(endpoint, payload, timeout=60)
             if result:
                 st.success(f"{result['operation'].title()} completed")
                 st.markdown('<div class="section-heading"><h3>Analysis result</h3><span>AI-generated · review before applying</span></div>', unsafe_allow_html=True)
